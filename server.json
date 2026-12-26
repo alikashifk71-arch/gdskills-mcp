@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alikashifk71-arch/gdskills-mcp",
+  "title": "GDSkills",
+  "description": "Search and browse public GDSkills courses on gdskills.pk via MCP.",
+  "repository": {
+    "url": "https://github.com/alikashifk71-arch/gdskills-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://gdskills.pk",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/alikashifk71-arch/gdskills-mcp:1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
