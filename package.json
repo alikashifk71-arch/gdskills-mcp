@@ -1,0 +1,14 @@
+{
+  "name": "gdskills-mcp",
+  "version": "1.0.0",
+  "description": "Search and browse public GDSkills courses on gdskills.pk via MCP.",
+  "mcpName": "io.github.alikashifk71-arch/gdskills-mcp",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": { "gdskills-mcp": "index.js" },
+  "scripts": { "start": "node index.js" },
+  "license": "MIT",
+  "homepage": "https://gdskills.pk",
+  "repository": { "type": "git", "url": "https://github.com/alikashifk71-arch/gdskills-mcp.git" },
+  "engines": { "node": ">=18" }
+}
