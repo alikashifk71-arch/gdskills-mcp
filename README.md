@@ -1,4 +1,7 @@
 # gdskills-mcp
+
+[![GDSkills MCP server](https://mcprush.com/badge/gdskills-mcp/card.svg)](https://mcprush.com/to/gdskills-mcp?ref=badge)
+
 Public MCP server for GDSkills (gdskills.pk) — search and browse courses via the Model Context Protocol.
 Registry name: io.github.alikashifk71-arch/gdskills-mcp
 
